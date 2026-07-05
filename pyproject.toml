@@ -1,0 +1,13 @@
+[project]
+name = "dynamic-safety-proxy-serivice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.139.0",
+    "httpx>=0.28.1",
+    "huggingface-hub>=1.22.0",
+    "pydantic>=2.13.4",
+    "uvicorn>=0.50.0",
+]
